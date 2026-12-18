@@ -1,7 +1,7 @@
 import sys, getpass, requests, urllib3
 urllib3.disable_warnings()  # XCC uses a self-signed cert
 
-W_ID, W_NAME = 30, 45  # column widths for the output table
+W_ID, W_NAME = 30, 90  # column widths for the output table
 
 user = input("BMC user: ")
 AUTH = (user, getpass.getpass("BMC password: "))
@@ -19,7 +19,7 @@ def firmware(bmc):
 
 for bmc in sys.argv[1:]:
     try:
-        print(f"== {bmc}")
+        print(f"== {bmc} ==")
         print(f"  {'ID':{W_ID}} {'NAME':{W_NAME}} VERSION")
         print(f"  {'-'*W_ID} {'-'*W_NAME} {'-'*7}")
         for fid, name, ver in firmware(bmc):
