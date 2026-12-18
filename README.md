@@ -29,6 +29,8 @@ $ python redfish-fwinv.py bmc01.example.com
 BMC user: admin
 BMC password:
 == bmc01.example.com
+  ID                             NAME                                          VERSION
+  ------------------------------ --------------------------------------------- -------
   BMC-Primary                    Firmware:BMC                                  1.20
   BMC-Primary-Pending            Firmware:BMC                                  None
   BMC-Backup                     Firmware:BMC                                  1.10
