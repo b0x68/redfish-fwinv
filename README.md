@@ -17,7 +17,7 @@ pip install requests
 ## Usage
 
 ```
-python fwinv.py <bmc-host> [<bmc-host> ...]
+python redfish-fwinv.py <bmc-host> [<bmc-host> ...]
 ```
 
 The script prompts for the BMC username and password. The password is read with `getpass`, so it is not echoed and never lands in shell history or environment variables.
@@ -25,7 +25,7 @@ The script prompts for the BMC username and password. The password is read with 
 Example:
 
 ```
-$ python fwinv.py bmc01.example.com
+$ python redfish-fwinv.py bmc01.example.com
 BMC user: admin
 BMC password:
 == bmc01.example.com
