@@ -1,7 +1,7 @@
 import sys, getpass, requests, urllib3
 urllib3.disable_warnings()  # XCC uses a self-signed cert
 
-W_ID, W_NAME = 30, 45
+W_ID, W_NAME = 30, 45  # column widths for the output table
 
 user = input("BMC user: ")
 AUTH = (user, getpass.getpass("BMC password: "))
