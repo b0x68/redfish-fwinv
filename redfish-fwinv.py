@@ -21,8 +21,8 @@ for bmc in sys.argv[1:]:
     try:
         print(f"== {bmc}")
         print(f"  {'ID':{W_ID}} {'NAME':{W_NAME}} VERSION")
-        print(f"  {fid:{W_ID}} {name:{W_NAME}} {ver}")
+        print(f"  {'-'*W_ID} {'-'*W_NAME} {'-'*7}")
         for fid, name, ver in firmware(bmc):
-            print(f"  {fid:30} {name:45} {ver}")
+            print(f"  {fid:{W_ID}} {name:{W_NAME}} {ver}")
     except requests.RequestException as e:
         print(f"  ERROR: {e}")
