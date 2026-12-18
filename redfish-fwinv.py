@@ -18,6 +18,8 @@ def firmware(bmc):
 for bmc in sys.argv[1:]:
     try:
         print(f"== {bmc}")
+        print(f"  {'ID':30} {'NAME':45} {'VERSION'}")
+        print(f"  {'-'*30} {'-'*45} {'-'*7}")
         for fid, name, ver in firmware(bmc):
             print(f"  {fid:30} {name:45} {ver}")
     except requests.RequestException as e:
